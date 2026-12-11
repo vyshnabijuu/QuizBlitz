@@ -1,0 +1,392 @@
+[
+  {
+    "id": 1,
+    "question": "Which language is mainly used to structure a web page?",
+    "category": "Web Development",
+    "options": [
+      "HTML",
+      "CSS",
+      "Python",
+      "SQL"
+    ],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "question": "Which planet is known as the Red Planet?",
+    "category": "Science",
+    "options": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "question": "What does CPU stand for?",
+    "category": "Technology",
+    "options": [
+      "Central Processing Unit",
+      "Computer Power Utility",
+      "Core Program Unit",
+      "Central Performance User"
+    ],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "question": "Which data format uses key-value pairs?",
+    "category": "Technology",
+    "options": [
+      "PNG",
+      "JSON",
+      "MP3",
+      "JPG"
+    ],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "question": "What is 12 \u00d7 8?",
+    "category": "Mathematics",
+    "options": [
+      "86",
+      "92",
+      "96",
+      "108"
+    ],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 6,
+    "question": "Which ocean is the largest?",
+    "category": "General Knowledge",
+    "options": [
+      "Atlantic",
+      "Indian",
+      "Arctic",
+      "Pacific"
+    ],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "question": "Which gas do plants absorb during photosynthesis?",
+    "category": "Science",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "question": "Which of these is a JavaScript framework?",
+    "category": "Programming",
+    "options": [
+      "React",
+      "MySQL",
+      "Figma",
+      "Linux"
+    ],
+    "answer": 0,
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "How many bits are in one byte?",
+    "category": "Technology",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10,
+    "question": "What is the capital of Japan?",
+    "category": "General Knowledge",
+    "options": [
+      "Seoul",
+      "Beijing",
+      "Tokyo",
+      "Bangkok"
+    ],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 11,
+    "question": "Which symbol is commonly used for comments in JavaScript single-line code?",
+    "category": "Programming",
+    "options": [
+      "##",
+      "//",
+      "<!--",
+      "**"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 12,
+    "question": "What is the time complexity of binary search on a sorted array?",
+    "category": "Programming",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n\u00b2)",
+      "O(1) always"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "question": "Which SQL command is used to retrieve data?",
+    "category": "Databases",
+    "options": [
+      "GET",
+      "OPEN",
+      "SELECT",
+      "PULL"
+    ],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 14,
+    "question": "What does CSS stand for?",
+    "category": "Web Development",
+    "options": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Styling System",
+      "Colourful Sheet Syntax"
+    ],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 15,
+    "question": "Which machine learning type uses labelled examples?",
+    "category": "Artificial Intelligence",
+    "options": [
+      "Unsupervised learning",
+      "Reinforcement learning",
+      "Supervised learning",
+      "Random learning"
+    ],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 16,
+    "question": "What is the result of 2\u2075?",
+    "category": "Mathematics",
+    "options": [
+      "10",
+      "16",
+      "25",
+      "32"
+    ],
+    "answer": 3,
+    "difficulty": "easy"
+  },
+  {
+    "id": 17,
+    "question": "Which protocol is commonly used to transfer web pages?",
+    "category": "Networking",
+    "options": [
+      "HTTP",
+      "FTP only",
+      "SMTP",
+      "SSH"
+    ],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": 18,
+    "question": "Which data structure follows FIFO?",
+    "category": "Programming",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 19,
+    "question": "What does RAM mainly provide?",
+    "category": "Technology",
+    "options": [
+      "Long-term storage",
+      "Temporary working memory",
+      "Internet access",
+      "Power backup"
+    ],
+    "answer": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": 20,
+    "question": "Which one is a NoSQL database?",
+    "category": "Databases",
+    "options": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "SQLite"
+    ],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 21,
+    "question": "In Python, which keyword defines a function?",
+    "category": "Programming",
+    "options": [
+      "func",
+      "define",
+      "def",
+      "function"
+    ],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 22,
+    "question": "Which layer of the OSI model is responsible for routing?",
+    "category": "Networking",
+    "options": [
+      "Physical",
+      "Network",
+      "Session",
+      "Presentation"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 23,
+    "question": "What is the binary representation of decimal 5?",
+    "category": "Technology",
+    "options": [
+      "101",
+      "110",
+      "111",
+      "100"
+    ],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": 24,
+    "question": "Which AI field focuses on understanding human language?",
+    "category": "Artificial Intelligence",
+    "options": [
+      "Computer vision",
+      "Natural language processing",
+      "Robotics",
+      "Data mining"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 25,
+    "question": "What does API stand for?",
+    "category": "Technology",
+    "options": [
+      "Application Programming Interface",
+      "Advanced Program Internet",
+      "Applied Process Integration",
+      "Application Protocol Input"
+    ],
+    "answer": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": 26,
+    "question": "Which sorting algorithm repeatedly selects the smallest remaining element?",
+    "category": "Programming",
+    "options": [
+      "Merge sort",
+      "Quick sort",
+      "Selection sort",
+      "Bubble sort"
+    ],
+    "answer": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": 27,
+    "question": "What is the main purpose of a database index?",
+    "category": "Databases",
+    "options": [
+      "Encrypt every record",
+      "Speed up data retrieval",
+      "Delete duplicate tables",
+      "Increase image quality"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 28,
+    "question": "Which one is an example of a renewable energy source?",
+    "category": "Science",
+    "options": [
+      "Coal",
+      "Natural gas",
+      "Solar power",
+      "Petrol"
+    ],
+    "answer": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": 29,
+    "question": "In a URL, what does HTTPS add compared with HTTP?",
+    "category": "Networking",
+    "options": [
+      "Compression only",
+      "Encrypted communication using TLS",
+      "A larger screen",
+      "Offline access"
+    ],
+    "answer": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": 30,
+    "question": "Which evaluation metric is the harmonic mean of precision and recall?",
+    "category": "Artificial Intelligence",
+    "options": [
+      "Accuracy",
+      "Specificity",
+      "F1-score",
+      "Mean squared error"
+    ],
+    "answer": 2,
+    "difficulty": "medium"
+  }
+]

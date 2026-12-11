@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizBlitz — Multiplayer Quiz Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">Q</span> Quiz<span>Blitz</span></a>
+      <div class="top-tag"><span class="live-dot"></span> MULTIPLAYER ARENA</div>
+    </header>
+
+    <section id="homeScreen" class="screen">
+      <div class="hero">
+        <div class="eyebrow">THINK FAST. PLAY SMART.</div>
+        <h1>Make every<br><span>second count.</span></h1>
+        <p class="hero-copy">A fast-paced live quiz battle. Create a room, invite your friends, and see who tops the leaderboard.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="showHost">Create a game <span>↗</span></button>
+          <button class="btn btn-secondary" id="showJoin">Join with PIN</button>
+        </div>
+        <div class="mini-stats"><div><b>30</b><small>QUESTIONS</small></div><i></i><div><b>15s</b><small>PER ROUND</small></div><i></i><div><b>50</b><small>PLAYERS / ROOM</small></div></div>
+      </div>
+      <div class="side-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-card card-one"><span>⚡</span><b>+950</b><small>QUICK ANSWER</small></div>
+        <div class="floating-card card-two"><span>🏆</span><b>#1</b><small>TOP PLAYER</small></div>
+        <div class="big-q">Q<span>!</span></div>
+        <div class="art-caption">YOUR BRAIN. YOUR BATTLE.</div>
+      </div>
+      <div class="modal" id="hostModal">
+        <div class="modal-card"><button class="close" data-close="hostModal">×</button><div class="eyebrow">GAME HOST</div><h2>Create your arena</h2><p>Choose a name to display in the room.</p><input id="hostName" maxlength="20" placeholder="Your name" value="Host"><button class="btn btn-primary full" id="createBtn">Create room</button><p class="error" id="hostError"></p></div>
+      </div>
+      <div class="modal" id="joinModal">
+        <div class="modal-card"><button class="close" data-close="joinModal">×</button><div class="eyebrow">PLAYER ENTRY</div><h2>Ready to compete?</h2><p>Enter the 6-digit PIN shared by your host.</p><input id="playerName" maxlength="20" placeholder="Your player name"><input id="roomPin" maxlength="6" inputmode="numeric" placeholder="6-digit game PIN"><button class="btn btn-primary full" id="joinBtn">Join game</button><p class="error" id="joinError"></p></div>
+      </div>
+    </section>
+
+    <section id="lobbyScreen" class="screen hidden">
+      <div class="section-head"><div><div class="eyebrow">THE ARENA IS OPEN</div><h1>Waiting room<span>.</span></h1><p>Share this PIN with your players.</p></div><div class="room-chip">ROOM <b id="roomCode">------</b></div></div>
+      <div class="lobby-grid">
+        <div class="panel invite-panel"><div class="panel-label">JOIN CODE</div><div class="pin-display" id="bigPin">------</div><button class="btn btn-secondary full" id="copyPin">Copy game PIN</button><div class="divider"></div><div class="panel-label">HOW TO JOIN</div><p class="muted">Players open this website on their own devices, choose “Join with PIN”, and enter the code above.</p><div class="host-note">✦ <span>You are the host. Start when everyone is ready.</span></div><button class="btn btn-primary full" id="startBtn">Start game <span>→</span></button><p class="error" id="startError"></p></div>
+        <div class="panel players-panel"><div class="panel-title"><h2>Players joined</h2><span class="count-pill" id="playerCount">0</span></div><div id="lobbyPlayers" class="player-list"><div class="empty-state">Waiting for players to join…</div></div><div class="lobby-foot">UP TO 50 PLAYERS CAN JOIN</div></div>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="screen hidden">
+      <div class="game-top"><div class="room-chip">ROOM <b id="gamePin">------</b></div><div class="progress-label">QUESTION <b id="questionCount">1 / 30</b></div><div class="timer" id="timer">15</div></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="question-area"><div class="eyebrow" id="questionCategory">CATEGORY</div><div class="difficulty" id="questionDifficulty">EASY</div><h1 id="questionText">Question appears here</h1><p class="muted" id="answerHint">Choose your answer before time runs out.</p></div>
+      <div class="answers-grid" id="answerOptions"></div>
+      <div class="game-bottom"><span id="answerStatus">⚡ Speed earns bonus points</span><span>YOUR SCORE <b id="myScore">0</b></span></div>
+    </section>
+
+    <section id="hostGameScreen" class="screen hidden">
+      <div class="section-head"><div><div class="eyebrow">LIVE GAME CONTROL</div><h1>Quiz in progress<span>.</span></h1><p>Players are answering on their own devices.</p></div><div class="room-chip">ROOM <b id="hostGamePin">------</b></div></div>
+      <div class="host-live-grid"><div class="panel current-panel"><div class="panel-label">CURRENT QUESTION</div><div class="host-q-number" id="hostQuestionNumber">01 / 30</div><h2 id="hostQuestionText">Waiting for question…</h2><div class="host-timer">Time left <b id="hostTimer">15s</b></div></div><div class="panel"><div class="panel-title"><h2>Live leaderboard</h2><span class="count-pill" id="hostPlayerCount">0</span></div><div id="hostPlayers" class="player-list"></div></div></div>
+      <div class="panel result-panel hidden" id="hostResult"><div class="panel-label">CORRECT ANSWER</div><h2 id="hostCorrectAnswer"></h2><p class="muted">Next question is starting shortly…</p></div>
+    </section>
+
+    <section id="resultScreen" class="screen hidden">
+      <div class="result-hero"><div class="trophy">🏆</div><div class="eyebrow">GAME COMPLETE</div><h1>That was a<br><span>blitz.</span></h1><p id="resultSubtitle">Here are the final standings.</p></div>
+      <div class="panel final-panel"><div class="panel-title"><h2>Final leaderboard</h2><span class="count-pill">TOP PLAYERS</span></div><div id="finalPlayers" class="player-list"></div></div>
+      <button class="btn btn-primary" id="backHome">Back to home</button>
+    </section>
+    <footer>QUIZBLITZ <span>•</span> BUILT FOR FRIENDLY COMPETITION</footer>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
